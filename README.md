@@ -24,6 +24,6 @@ Tìm hiểu cơ chế CPU Credit của EC2 T3, so sánh hiệu năng giữa t3.m
 
 ## Thông tin sinh viên
 
-- Họ tên: [Họ và tên]
-- MSSV: [MSSV]
+- Họ tên: Lý Đông Thịnh
+- MSSV: 24110337
 - GVHD: Huỳnh Xuân Phụng
