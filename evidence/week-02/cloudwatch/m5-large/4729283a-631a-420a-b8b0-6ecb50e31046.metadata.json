@@ -1,0 +1,21 @@
+{
+  "case": "m5-large",
+  "instance_id": "i-00ec27e9ec66ca32b",
+  "command_id": "4729283a-631a-420a-b8b0-6ecb50e31046",
+  "instance_type": "m5.large",
+  "region": "us-east-1",
+  "ssm_status": "Success",
+  "benchmark_start_utc": "2026-12-17T20:19:21Z",
+  "benchmark_end_utc": "2026-12-17T20:35:21Z",
+  "query_start_utc": "2026-12-17T20:10:00Z",
+  "query_end_utc_exclusive": "2026-12-17T20:45:00Z",
+  "period_seconds": 300,
+  "required_missing_or_incomplete": [],
+  "sysbench": {
+    "events_per_second": 642.2,
+    "total_events": 38534,
+    "avg_latency_ms": 3.11,
+    "p95_latency_ms": 3.13
+  },
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8175M CPU @ 2.50GHz"
+}

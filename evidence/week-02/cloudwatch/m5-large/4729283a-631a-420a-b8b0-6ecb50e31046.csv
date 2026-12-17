@@ -1,0 +1,6 @@
+timestamp_utc,case,instance_id,region,period_seconds,overlaps_benchmark,CPUUtilization_Average
+2026-12-17T20:15:00Z,m5-large,i-00ec27e9ec66ca32b,us-east-1,300,1,10.81374492913121
+2026-12-17T20:20:00Z,m5-large,i-00ec27e9ec66ca32b,us-east-1,300,1,17.091453510626742
+2026-12-17T20:25:00Z,m5-large,i-00ec27e9ec66ca32b,us-east-1,300,1,99.960666505391
+2026-12-17T20:30:00Z,m5-large,i-00ec27e9ec66ca32b,us-east-1,300,1,99.96199886387649
+2026-12-17T20:35:00Z,m5-large,i-00ec27e9ec66ca32b,us-east-1,300,1,63.971997666472205
