@@ -1,0 +1,1 @@
+Đặt ảnh chụp mới tại đây theo tên gợi ý trong week-03/aws-checklist.md. Không dùng ảnh giả lập, không để lộ key/token. Giữ account, region và thời gian hoặc ảnh định danh cùng phiên theo yêu cầu GVHD.

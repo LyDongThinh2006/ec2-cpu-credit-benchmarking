@@ -1,0 +1,193 @@
+{
+  "time_utc": "2026-12-24T18:38:06+00:00",
+  "region": "us-east-1",
+  "scope": "Four Week 2 instance IDs in us-east-1; not a full account audit",
+  "account": "590184001495",
+  "instances_query": {
+    "ok": true
+  },
+  "instances": [
+    {
+      "case": "t3-standard",
+      "instance_id": "i-0c8e45e0a399bd9d7",
+      "instance_type": "t3.medium",
+      "state": "stopped",
+      "tags": {
+        "Project": "EC2-Benchmarking",
+        "Owner": "24110337",
+        "Name": "benchmark-t3-standard"
+      },
+      "iam_instance_profile": "LabInstanceProfile",
+      "imdsv2_tokens": "required",
+      "has_public_ipv4": false,
+      "security_group_ids": [
+        "sg-0e8e38b03fc418749"
+      ],
+      "attached_volume_ids": [
+        "vol-051d48260f81f0b6d"
+      ],
+      "credit_mode": "standard"
+    },
+    {
+      "case": "t3-unlimited",
+      "instance_id": "i-00a914733efd4537f",
+      "instance_type": "t3.medium",
+      "state": "stopped",
+      "tags": {
+        "Project": "EC2-Benchmarking",
+        "Name": "benchmark-t3-unlimited",
+        "Owner": "24110337"
+      },
+      "iam_instance_profile": "LabInstanceProfile",
+      "imdsv2_tokens": "required",
+      "has_public_ipv4": false,
+      "security_group_ids": [
+        "sg-0e8e38b03fc418749"
+      ],
+      "attached_volume_ids": [
+        "vol-02d43e2dbc9e976ae"
+      ],
+      "credit_mode": "unlimited"
+    },
+    {
+      "case": "m5-large",
+      "instance_id": "i-00ec27e9ec66ca32b",
+      "instance_type": "m5.large",
+      "state": "stopped",
+      "tags": {
+        "Name": "benchmark-m5",
+        "Owner": "24110337",
+        "Project": "EC2-Benchmarking"
+      },
+      "iam_instance_profile": "LabInstanceProfile",
+      "imdsv2_tokens": "required",
+      "has_public_ipv4": false,
+      "security_group_ids": [
+        "sg-0e8e38b03fc418749"
+      ],
+      "attached_volume_ids": [
+        "vol-0d94fc98d1dfa0fba"
+      ]
+    },
+    {
+      "case": "c5-large",
+      "instance_id": "i-0d2152d74892424b9",
+      "instance_type": "c5.large",
+      "state": "stopped",
+      "tags": {
+        "Owner": "24110337",
+        "Project": "EC2-Benchmarking",
+        "Name": "benchmark-c5"
+      },
+      "iam_instance_profile": "LabInstanceProfile",
+      "imdsv2_tokens": "required",
+      "has_public_ipv4": false,
+      "security_group_ids": [
+        "sg-0e8e38b03fc418749"
+      ],
+      "attached_volume_ids": [
+        "vol-0d89b4a1fc130fab9"
+      ]
+    }
+  ],
+  "security_groups": {
+    "ok": true,
+    "items": [
+      {
+        "id": "sg-0e8e38b03fc418749",
+        "name": "ec2-benchmark-sg",
+        "tags": {
+          "Owner": "24110337",
+          "Project": "EC2-Benchmarking"
+        },
+        "inbound": [],
+        "outbound": [
+          {
+            "protocol": "-1",
+            "from": null,
+            "to": null,
+            "world_ipv4": true,
+            "world_ipv6": false,
+            "other_ipv4_ranges": 0,
+            "other_ipv6_ranges": 0,
+            "referenced_security_groups": 0,
+            "prefix_lists": 0
+          }
+        ]
+      }
+    ]
+  },
+  "volumes": {
+    "ok": true,
+    "items": [
+      {
+        "id": "vol-0d89b4a1fc130fab9",
+        "type": "gp3",
+        "size_gib": 12,
+        "state": "in-use",
+        "encrypted": false,
+        "tags": {
+          "Project": "EC2-Benchmarking",
+          "Owner": "24110337"
+        }
+      },
+      {
+        "id": "vol-0d94fc98d1dfa0fba",
+        "type": "gp3",
+        "size_gib": 12,
+        "state": "in-use",
+        "encrypted": false,
+        "tags": {
+          "Owner": "24110337",
+          "Project": "EC2-Benchmarking"
+        }
+      },
+      {
+        "id": "vol-051d48260f81f0b6d",
+        "type": "gp3",
+        "size_gib": 12,
+        "state": "in-use",
+        "encrypted": false,
+        "tags": {
+          "Owner": "24110337",
+          "Project": "EC2-Benchmarking"
+        }
+      },
+      {
+        "id": "vol-02d43e2dbc9e976ae",
+        "type": "gp3",
+        "size_gib": 12,
+        "state": "in-use",
+        "encrypted": false,
+        "tags": {
+          "Owner": "24110337",
+          "Project": "EC2-Benchmarking"
+        }
+      }
+    ]
+  },
+  "historical_surplus_charged": {
+    "ok": true,
+    "start_utc": "2026-12-17T19:35:00Z",
+    "end_utc": "2026-12-17T20:30:00Z",
+    "points": [
+      {
+        "timestamp_utc": "2026-12-17T19:40:00+00:00",
+        "sum_credits": 0.0
+      },
+      {
+        "timestamp_utc": "2026-12-17T19:45:00+00:00",
+        "sum_credits": 0.0
+      },
+      {
+        "timestamp_utc": "2026-12-17T19:50:00+00:00",
+        "sum_credits": 0.0
+      },
+      {
+        "timestamp_utc": "2026-12-17T19:55:00+00:00",
+        "sum_credits": 14.443473516666666
+      }
+    ],
+    "note": "Only returned points; not an actual cost statement."
+  }
+}

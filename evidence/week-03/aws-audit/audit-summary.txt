@@ -1,0 +1,21 @@
+Week 3 AWS audit (read-only)
+UTC: 2026-12-24T18:38:06+00:00
+Region: us-east-1
+Account: 590184001495
+Four Week 2 instance IDs in us-east-1; not a full account audit
+
+t3-standard    i-0c8e45e0a399bd9d7  stopped  mode=standard  profile=LabInstanceProfile  IMDS=required
+  Project=EC2-Benchmarking Owner=24110337
+t3-unlimited   i-00a914733efd4537f  stopped  mode=unlimited  profile=LabInstanceProfile  IMDS=required
+  Project=EC2-Benchmarking Owner=24110337
+m5-large       i-00ec27e9ec66ca32b  stopped  mode=n/a  profile=LabInstanceProfile  IMDS=required
+  Project=EC2-Benchmarking Owner=24110337
+c5-large       i-0d2152d74892424b9  stopped  mode=n/a  profile=LabInstanceProfile  IMDS=required
+  Project=EC2-Benchmarking Owner=24110337
+SG ec2-benchmark-sg (sg-0e8e38b03fc418749): inbound=0, world_ingress=False, outbound=1
+Referenced EBS: 4 volumes, 48 GiB (not account-wide)
+Historical charged credits: 4 point(s); sum observed=14.443474
+
+Check every state; not_returned is unknown, not 'stopped'.
+If an owned benchmark instance is running, stop it in the Console.
+Review billing, unassociated volumes, S3 and other project resources manually.
