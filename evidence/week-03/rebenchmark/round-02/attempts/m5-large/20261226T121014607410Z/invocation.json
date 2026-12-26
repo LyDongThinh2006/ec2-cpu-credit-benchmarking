@@ -1,0 +1,11 @@
+{
+  "CommandId": "2ef5b2a5-b10c-4858-92a1-d7ae29aadb29",
+  "InstanceId": "i-00ec27e9ec66ca32b",
+  "DocumentName": "AWS-RunShellScript",
+  "ResponseCode": 0,
+  "Status": "Success",
+  "StatusDetails": "Success",
+  "ExecutionStartDateTime": "2026-12-26T12:12:50.511Z",
+  "ExecutionEndDateTime": "2026-12-26T12:28:50.511Z",
+  "ExecutionElapsedTime": "PT16M0.24S"
+}

@@ -1,0 +1,23 @@
+{
+  "round": "round-01",
+  "case": "t3-standard",
+  "instance_id": "i-0c8e45e0a399bd9d7",
+  "type": "t3.medium",
+  "credit_mode": "standard",
+  "account": "590184001495",
+  "region": "us-east-1",
+  "status": "success",
+  "final_state": "stopped",
+  "manual": true,
+  "source_sha256": "bd10f581a8b5552e52856cd2532ed0c5c2b72d1cf76976a856469dc7aa54053b",
+  "payload_sha256": "6897fbc1c0f963bad3d0f28946976aab640a200ac2c573958aa97ef8ae098a96",
+  "command_id": "31e77a03-5b9c-42c2-b1e5-d26677450a72",
+  "benchmark_start_utc": "2026-12-26T11:29:54Z",
+  "benchmark_end_utc": "2026-12-26T11:45:54Z",
+  "start_requested_utc": null,
+  "ssm_sent_utc": null,
+  "ssm_success_observed_utc": "2026-12-26T11:57:36Z",
+  "stop_requested_utc": null,
+  "stopped_observed_utc": "2026-12-26T11:57:34Z",
+  "note": "Manual stop observed after run; exact stop request time unavailable. Require console image."
+}

@@ -1,0 +1,76 @@
+REBENCHMARK_ROUND=round-02
+CASE=t3-standard
+INSTANCE_ID=i-0c8e45e0a399bd9d7
+INSTANCE_TYPE=t3.medium
+REGION=us-east-1
+OS=Ubuntu 24.04.5 LTS
+ARCH=x86_64
+VCPU=2
+CPU_MODEL=Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz
+SETUP_START_UTC=2026-12-26T12:13:00Z
+SETUP_OK
+sysbench 1.0.20
+stress-ng, version 0.17.06 (gcc 13.2.0, x86_64 Linux 7.0.0-1021-aws)
+SETUP_END_UTC=2026-12-26T12:13:00Z
+BENCHMARK_START_UTC=2026-12-26T12:13:00Z
+STRESS_LOW_START_UTC=2026-12-26T12:13:00Z
+stress-ng: info:  [920] setting to a 5 mins, 0 secs run per stressor
+stress-ng: info:  [920] dispatching hogs: 2 cpu
+stress-ng: info:  [920] note: /proc/sys/kernel/sched_autogroup_enabled is 1 and this can impact scheduling throughput for processes not attached to a tty. Setting this to 0 may improve performance metrics
+stress-ng: metrc: [920] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [920]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [920] cpu               60823    300.00     60.08      0.07       202.74        1011.18
+stress-ng: info:  [920] skipped: 0
+stress-ng: info:  [920] passed: 2: cpu (2)
+stress-ng: info:  [920] failed: 0
+stress-ng: info:  [920] metrics untrustworthy: 0
+stress-ng: info:  [920] successful run completed in 5 mins, 0.00 secs
+STRESS_LOW_END_UTC=2026-12-26T12:18:00Z
+SYSBENCH_START_UTC=2026-12-26T12:18:00Z
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 2
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   635.83
+
+General statistics:
+    total time:                          60.0018s
+    total number of events:              38152
+
+Latency (ms):
+         min:                                    2.85
+         avg:                                    3.14
+         max:                                   26.01
+         95th percentile:                        3.13
+         sum:                               119986.23
+
+Threads fairness:
+    events (avg/stddev):           19076.0000/1.00
+    execution time (avg/stddev):   59.9931/0.00
+
+SYSBENCH_END_UTC=2026-12-26T12:19:00Z
+STRESS_HIGH_START_UTC=2026-12-26T12:19:00Z
+stress-ng: info:  [958] setting to a 10 mins, 0 secs run per stressor
+stress-ng: info:  [958] dispatching hogs: 2 cpu
+stress-ng: info:  [958] note: /proc/sys/kernel/sched_autogroup_enabled is 1 and this can impact scheduling throughput for processes not attached to a tty. Setting this to 0 may improve performance metrics
+stress-ng: metrc: [958] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [958]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [958] cpu              403866    600.00   1198.35      0.13       673.11         336.98
+stress-ng: info:  [958] skipped: 0
+stress-ng: info:  [958] passed: 2: cpu (2)
+stress-ng: info:  [958] failed: 0
+stress-ng: info:  [958] metrics untrustworthy: 0
+stress-ng: info:  [958] successful run completed in 10 mins, 0.00 secs
+STRESS_HIGH_END_UTC=2026-12-26T12:29:00Z
+BENCHMARK_END_UTC=2026-12-26T12:29:00Z
+BENCHMARK_STATUS=success

@@ -1,0 +1,21 @@
+{
+  "case": "c5-large",
+  "instance_id": "i-0d2152d74892424b9",
+  "command_id": "d60c5796-fed6-4e9b-a38d-273a1398ab33",
+  "instance_type": "c5.large",
+  "region": "us-east-1",
+  "ssm_status": "Success",
+  "benchmark_start_utc": "2026-12-26T11:28:57Z",
+  "benchmark_end_utc": "2026-12-26T11:44:57Z",
+  "query_start_utc": "2026-12-26T11:20:00Z",
+  "query_end_utc_exclusive": "2026-12-26T11:50:00Z",
+  "period_seconds": 300,
+  "required_missing_or_incomplete": [],
+  "sysbench": {
+    "events_per_second": 705.03,
+    "total_events": 42304,
+    "avg_latency_ms": 2.84,
+    "p95_latency_ms": 2.86
+  },
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8124M CPU @ 3.00GHz"
+}

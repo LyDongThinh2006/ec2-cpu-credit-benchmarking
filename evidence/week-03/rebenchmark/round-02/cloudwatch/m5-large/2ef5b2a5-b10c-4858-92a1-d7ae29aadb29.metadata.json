@@ -1,0 +1,21 @@
+{
+  "case": "m5-large",
+  "instance_id": "i-00ec27e9ec66ca32b",
+  "command_id": "2ef5b2a5-b10c-4858-92a1-d7ae29aadb29",
+  "instance_type": "m5.large",
+  "region": "us-east-1",
+  "ssm_status": "Success",
+  "benchmark_start_utc": "2026-12-26T12:12:50Z",
+  "benchmark_end_utc": "2026-12-26T12:28:50Z",
+  "query_start_utc": "2026-12-26T12:05:00Z",
+  "query_end_utc_exclusive": "2026-12-26T12:35:00Z",
+  "period_seconds": 300,
+  "required_missing_or_incomplete": [],
+  "sysbench": {
+    "events_per_second": 642.95,
+    "total_events": 38579,
+    "avg_latency_ms": 3.11,
+    "p95_latency_ms": 3.13
+  },
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz"
+}

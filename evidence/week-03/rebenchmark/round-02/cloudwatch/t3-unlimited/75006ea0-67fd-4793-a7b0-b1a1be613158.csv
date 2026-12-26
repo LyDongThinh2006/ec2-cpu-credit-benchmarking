@@ -1,0 +1,5 @@
+timestamp_utc,case,instance_id,region,period_seconds,overlaps_benchmark,CPUUtilization_Average,CPUCreditBalance_Average,CPUCreditUsage_Sum,CPUSurplusCreditBalance_Average,CPUSurplusCreditsCharged_Sum
+2026-12-26T12:10:00Z,t3-unlimited,i-00a914733efd4537f,us-east-1,300,1,4.0822997393506615,,,,
+2026-12-26T12:15:00Z,t3-unlimited,i-00a914733efd4537f,us-east-1,300,1,44.945356188503,1.2829991833333334,0.79145415,0.0,0.0
+2026-12-26T12:20:00Z,t3-unlimited,i-00a914733efd4537f,us-east-1,300,1,99.91280779567546,0.0,5.869292166666667,2.58653965,0.0
+2026-12-26T12:25:00Z,t3-unlimited,i-00a914733efd4537f,us-east-1,300,1,99.99542591824394,0.0,10.0035294,10.589415716666666,15.399327683333333

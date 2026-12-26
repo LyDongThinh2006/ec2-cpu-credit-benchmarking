@@ -1,0 +1,26 @@
+2026-12-26T12:10:14Z Running cases: ['t3-standard', 't3-unlimited', 'm5-large', 'c5-large'] . Stay in CloudShell and watch EC2 Console.
+2026-12-26T12:10:22Z round-02 m5-large waiting for EC2 status checks / SSM Online
+2026-12-26T12:10:24Z round-02 c5-large waiting for EC2 status checks / SSM Online
+2026-12-26T12:10:24Z round-02 t3-unlimited waiting for EC2 status checks / SSM Online
+2026-12-26T12:10:24Z round-02 t3-standard waiting for EC2 status checks / SSM Online
+2026-12-26T12:12:50Z round-02 m5-large SSM Command ID = 2ef5b2a5-b10c-4858-92a1-d7ae29aadb29
+2026-12-26T12:12:53Z m5-large InProgress
+2026-12-26T12:12:53Z round-02 t3-unlimited SSM Command ID = 75006ea0-67fd-4793-a7b0-b1a1be613158
+2026-12-26T12:12:56Z t3-unlimited InProgress
+2026-12-26T12:12:57Z round-02 c5-large SSM Command ID = 7956d18a-0061-4207-ac56-a383266ca397
+2026-12-26T12:12:59Z c5-large InProgress
+2026-12-26T12:12:59Z round-02 t3-standard SSM Command ID = 7bf0c4a5-f821-4f15-8b28-71e4173f77f8
+2026-12-26T12:13:00Z t3-standard InProgress
+2026-12-26T12:28:57Z m5-large Success
+2026-12-26T12:28:57Z m5-large SUCCESS; stop now
+2026-12-26T12:29:01Z t3-unlimited Success
+2026-12-26T12:29:01Z t3-unlimited SUCCESS; stop now
+2026-12-26T12:29:06Z c5-large Success
+2026-12-26T12:29:06Z c5-large SUCCESS; stop now
+2026-12-26T12:29:06Z t3-standard Success
+2026-12-26T12:29:06Z t3-standard SUCCESS; stop now
+2026-12-26T12:29:24Z i-00a914733efd4537f STOPPED
+2026-12-26T12:29:29Z i-00ec27e9ec66ca32b STOPPED
+2026-12-26T12:29:32Z i-0d2152d74892424b9 STOPPED
+2026-12-26T12:29:33Z i-0c8e45e0a399bd9d7 STOPPED
+2026-12-26T12:29:33Z round-02 SUCCESS + STOPPED 4 /4

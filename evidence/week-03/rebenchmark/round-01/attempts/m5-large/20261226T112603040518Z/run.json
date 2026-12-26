@@ -1,0 +1,18 @@
+{
+  "round": "round-01",
+  "case": "m5-large",
+  "instance_id": "i-00ec27e9ec66ca32b",
+  "type": "m5.large",
+  "credit_mode": null,
+  "account": "590184001495",
+  "region": "us-east-1",
+  "created_utc": "2026-12-26T11:26:03Z",
+  "status": "started",
+  "source_sha256": "bd10f581a8b5552e52856cd2532ed0c5c2b72d1cf76976a856469dc7aa54053b",
+  "payload_sha256": "478a7ea4e55c16c7fb2d98d7c6bdbe27ec117bbed9c2a3341a0b49dcaa7a5cb0",
+  "start_requested_utc": "2026-12-26T11:26:09Z",
+  "running_observed_utc": "2026-12-26T11:28:58Z",
+  "has_public_ipv4_while_running": true,
+  "command_id": "4f45d3bf-c9f0-4648-b0f9-7c21be23d070",
+  "ssm_sent_utc": "2026-12-26T11:28:59Z"
+}

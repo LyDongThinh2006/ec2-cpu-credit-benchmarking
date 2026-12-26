@@ -1,0 +1,118 @@
+{
+  "time_utc": "2026-12-26T12:10:14Z",
+  "account": "590184001495",
+  "region": "us-east-1",
+  "instances": [
+    {
+      "case": "t3-standard",
+      "instance_id": "i-0c8e45e0a399bd9d7",
+      "instance_type": "t3.medium",
+      "state": "stopped",
+      "vcpu": 2,
+      "credit_mode": "standard",
+      "profile": "LabInstanceProfile",
+      "imdsv2": "required",
+      "public_ipv4": false,
+      "ami": "ami-0a084a1652a5603a3",
+      "az": "us-east-1a",
+      "tags": {
+        "Project": "EC2-Benchmarking",
+        "Owner": "24110337",
+        "Name": "benchmark-t3-standard"
+      },
+      "security_group_ids": [
+        "sg-0e8e38b03fc418749"
+      ],
+      "volume_ids": [
+        "vol-051d48260f81f0b6d"
+      ]
+    },
+    {
+      "case": "t3-unlimited",
+      "instance_id": "i-00a914733efd4537f",
+      "instance_type": "t3.medium",
+      "state": "stopped",
+      "vcpu": 2,
+      "credit_mode": "unlimited",
+      "profile": "LabInstanceProfile",
+      "imdsv2": "required",
+      "public_ipv4": false,
+      "ami": "ami-0a084a1652a5603a3",
+      "az": "us-east-1a",
+      "tags": {
+        "Project": "EC2-Benchmarking",
+        "Name": "benchmark-t3-unlimited",
+        "Owner": "24110337"
+      },
+      "security_group_ids": [
+        "sg-0e8e38b03fc418749"
+      ],
+      "volume_ids": [
+        "vol-02d43e2dbc9e976ae"
+      ]
+    },
+    {
+      "case": "m5-large",
+      "instance_id": "i-00ec27e9ec66ca32b",
+      "instance_type": "m5.large",
+      "state": "stopped",
+      "vcpu": 2,
+      "credit_mode": null,
+      "profile": "LabInstanceProfile",
+      "imdsv2": "required",
+      "public_ipv4": false,
+      "ami": "ami-0a084a1652a5603a3",
+      "az": "us-east-1a",
+      "tags": {
+        "Name": "benchmark-m5",
+        "Owner": "24110337",
+        "Project": "EC2-Benchmarking"
+      },
+      "security_group_ids": [
+        "sg-0e8e38b03fc418749"
+      ],
+      "volume_ids": [
+        "vol-0d94fc98d1dfa0fba"
+      ]
+    },
+    {
+      "case": "c5-large",
+      "instance_id": "i-0d2152d74892424b9",
+      "instance_type": "c5.large",
+      "state": "stopped",
+      "vcpu": 2,
+      "credit_mode": null,
+      "profile": "LabInstanceProfile",
+      "imdsv2": "required",
+      "public_ipv4": false,
+      "ami": "ami-0a084a1652a5603a3",
+      "az": "us-east-1a",
+      "tags": {
+        "Owner": "24110337",
+        "Project": "EC2-Benchmarking",
+        "Name": "benchmark-c5"
+      },
+      "security_group_ids": [
+        "sg-0e8e38b03fc418749"
+      ],
+      "volume_ids": [
+        "vol-0d89b4a1fc130fab9"
+      ]
+    }
+  ],
+  "security_groups": [
+    {
+      "id": "sg-0e8e38b03fc418749",
+      "inbound_count": 0,
+      "tags": {
+        "Owner": "24110337",
+        "Project": "EC2-Benchmarking"
+      }
+    }
+  ],
+  "region_ebs_gib": 48,
+  "benchmark_ebs_gib": 48,
+  "other_active_instances": [],
+  "ssm_source_sha256": "bd10f581a8b5552e52856cd2532ed0c5c2b72d1cf76976a856469dc7aa54053b",
+  "exporter_sha256": "63c7dc04e6d9235df519b51914d60c00ebaa5c25b4662d1e6020c4dbc36cf81f"
+}
