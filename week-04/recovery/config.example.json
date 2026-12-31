@@ -1,0 +1,12 @@
+{
+  "status": "EXAMPLE_ONLY_NOT_DEPLOYABLE",
+  "note": "Không điền tay hoặc dùng file ví dụ để deploy. Chạy recovery.py export trên AWS khi 4 EC2 gốc còn Stopped để lấy config thật; thiếu subnet/VPC/thuộc tính gốc sẽ chặn.",
+  "account": "590184001495",
+  "region": "us-east-1",
+  "az": "us-east-1a",
+  "source_ami": "ami-0a084a1652a5603a3",
+  "profile": "LabInstanceProfile",
+  "subnet_id": null,
+  "vpc_id": null,
+  "cases": {"t3-standard":"t3.medium Standard","t3-unlimited":"t3.medium Unlimited","m5-large":"m5.large","c5-large":"c5.large"}
+}

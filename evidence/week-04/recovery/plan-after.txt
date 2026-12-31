@@ -1,0 +1,18 @@
+{
+  "time_utc": "2026-12-31T18:50:09Z",
+  "account": "590184001495",
+  "region": "us-east-1",
+  "config_sha256": "7539946fa0d074e27e40c8d1d075dbcdf1e042b40d256e36f9f9fb378ec8334e",
+  "instance_count": 4,
+  "planned_vcpu": 8,
+  "planned_ebs_gib": 48,
+  "existing_project_instances": [],
+  "existing_project_volumes": [],
+  "existing_project_groups": [],
+  "other_active": [],
+  "region_ebs_gib": 0,
+  "associate_public_ipv4": true,
+  "launchable_now": true,
+  "status": "PLAN_READY"
+}
+PLAN ONLY — no resources modified

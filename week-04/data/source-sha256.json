@@ -1,0 +1,8 @@
+{
+  "variability.csv": "a516df0d10a2fc8946633a7c65996fd18f9734ce5d9570292ec32e99a10de3d8",
+  "per-run.csv": "71c3d50d4a93f893abe6ba66404c11d29cd79a808aa409cdaeb26a93dbf5637d",
+  "aligned-cloudwatch.csv": "df95166fb64edcdefd39d4f650648d9958cb4fbd99513c4bddbb74e146ac77fa",
+  "04-cpu-utilization.png": "0a5f7a48df8aef935165fab3923eef9cd54798f71167979b40968c13c5590d68",
+  "02-credit-balance.png": "9ee2c78f9bddaa5700b8d6efd9f442c2a8a1be64769521a37a012156c830911e",
+  "03-credit-usage.png": "a1021d2c7b67f23d2ffbaf1e6b15462aa9acffd08c52354eee8686dc31938a37"
+}

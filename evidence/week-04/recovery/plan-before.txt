@@ -1,0 +1,30 @@
+{
+  "time_utc": "2026-12-31T18:30:05Z",
+  "account": "590184001495",
+  "region": "us-east-1",
+  "config_sha256": "7539946fa0d074e27e40c8d1d075dbcdf1e042b40d256e36f9f9fb378ec8334e",
+  "instance_count": 4,
+  "planned_vcpu": 8,
+  "planned_ebs_gib": 48,
+  "existing_project_instances": [
+    "i-00ec27e9ec66ca32b",
+    "i-0d2152d74892424b9",
+    "i-0c8e45e0a399bd9d7",
+    "i-00a914733efd4537f"
+  ],
+  "existing_project_volumes": [
+    "vol-0d89b4a1fc130fab9",
+    "vol-0d94fc98d1dfa0fba",
+    "vol-051d48260f81f0b6d",
+    "vol-02d43e2dbc9e976ae"
+  ],
+  "existing_project_groups": [
+    "sg-0e8e38b03fc418749"
+  ],
+  "other_active": [],
+  "region_ebs_gib": 48,
+  "associate_public_ipv4": true,
+  "launchable_now": false,
+  "status": "PLAN_BLOCKED_EXISTING_RESOURCES_OR_QUOTA"
+}
+PLAN ONLY — no resources modified

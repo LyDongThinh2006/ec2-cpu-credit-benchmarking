@@ -1,0 +1,353 @@
+{
+  "time_utc": "2026-12-31T18:24:48.433677+00:00",
+  "phase": "before",
+  "expected_account": "590184001495",
+  "region": "us-east-1",
+  "scope": {
+    "project": "EC2-Benchmarking",
+    "owner": "24110337"
+  },
+  "read_only": true,
+  "account": "590184001495",
+  "known": {
+    "instances": [
+      {
+        "id": "i-0c8e45e0a399bd9d7",
+        "state": "running",
+        "type": "t3.medium",
+        "ownership": "owned",
+        "tags": {
+          "Project": "EC2-Benchmarking",
+          "Owner": "24110337",
+          "Name": "benchmark-t3-standard"
+        },
+        "volumes": [
+          {
+            "id": "vol-051d48260f81f0b6d",
+            "delete_on_termination": true
+          }
+        ],
+        "security_groups": [
+          "sg-0e8e38b03fc418749"
+        ],
+        "api": "OK"
+      },
+      {
+        "id": "i-00a914733efd4537f",
+        "state": "running",
+        "type": "t3.medium",
+        "ownership": "owned",
+        "tags": {
+          "Project": "EC2-Benchmarking",
+          "Name": "benchmark-t3-unlimited",
+          "Owner": "24110337"
+        },
+        "volumes": [
+          {
+            "id": "vol-02d43e2dbc9e976ae",
+            "delete_on_termination": true
+          }
+        ],
+        "security_groups": [
+          "sg-0e8e38b03fc418749"
+        ],
+        "api": "OK"
+      },
+      {
+        "id": "i-00ec27e9ec66ca32b",
+        "state": "running",
+        "type": "m5.large",
+        "ownership": "owned",
+        "tags": {
+          "Name": "benchmark-m5",
+          "Owner": "24110337",
+          "Project": "EC2-Benchmarking"
+        },
+        "volumes": [
+          {
+            "id": "vol-0d94fc98d1dfa0fba",
+            "delete_on_termination": true
+          }
+        ],
+        "security_groups": [
+          "sg-0e8e38b03fc418749"
+        ],
+        "api": "OK"
+      },
+      {
+        "id": "i-0d2152d74892424b9",
+        "state": "running",
+        "type": "c5.large",
+        "ownership": "owned",
+        "tags": {
+          "Owner": "24110337",
+          "Project": "EC2-Benchmarking",
+          "Name": "benchmark-c5"
+        },
+        "volumes": [
+          {
+            "id": "vol-0d89b4a1fc130fab9",
+            "delete_on_termination": true
+          }
+        ],
+        "security_groups": [
+          "sg-0e8e38b03fc418749"
+        ],
+        "api": "OK"
+      }
+    ],
+    "volumes": [
+      {
+        "id": "vol-051d48260f81f0b6d",
+        "state": "in-use",
+        "size_gib": 12,
+        "ownership": "owned",
+        "tags": {
+          "Owner": "24110337",
+          "Project": "EC2-Benchmarking"
+        },
+        "attached_to": [
+          "i-0c8e45e0a399bd9d7"
+        ],
+        "api": "OK"
+      },
+      {
+        "id": "vol-02d43e2dbc9e976ae",
+        "state": "in-use",
+        "size_gib": 12,
+        "ownership": "owned",
+        "tags": {
+          "Owner": "24110337",
+          "Project": "EC2-Benchmarking"
+        },
+        "attached_to": [
+          "i-00a914733efd4537f"
+        ],
+        "api": "OK"
+      },
+      {
+        "id": "vol-0d94fc98d1dfa0fba",
+        "state": "in-use",
+        "size_gib": 12,
+        "ownership": "owned",
+        "tags": {
+          "Owner": "24110337",
+          "Project": "EC2-Benchmarking"
+        },
+        "attached_to": [
+          "i-00ec27e9ec66ca32b"
+        ],
+        "api": "OK"
+      },
+      {
+        "id": "vol-0d89b4a1fc130fab9",
+        "state": "in-use",
+        "size_gib": 12,
+        "ownership": "owned",
+        "tags": {
+          "Project": "EC2-Benchmarking",
+          "Owner": "24110337"
+        },
+        "attached_to": [
+          "i-0d2152d74892424b9"
+        ],
+        "api": "OK"
+      }
+    ],
+    "security_groups": [
+      {
+        "id": "sg-0e8e38b03fc418749",
+        "name": "ec2-benchmark-sg",
+        "ownership": "owned",
+        "tags": {
+          "Owner": "24110337",
+          "Project": "EC2-Benchmarking"
+        },
+        "inbound_rule_count": 0,
+        "api": "OK"
+      }
+    ]
+  },
+  "tagged": {
+    "instances": {
+      "ok": true,
+      "items": [
+        {
+          "id": "i-00ec27e9ec66ca32b",
+          "state": "running",
+          "type": "m5.large",
+          "ownership": "owned",
+          "tags": {
+            "Name": "benchmark-m5",
+            "Owner": "24110337",
+            "Project": "EC2-Benchmarking"
+          },
+          "volumes": [
+            {
+              "id": "vol-0d94fc98d1dfa0fba",
+              "delete_on_termination": true
+            }
+          ],
+          "security_groups": [
+            "sg-0e8e38b03fc418749"
+          ]
+        },
+        {
+          "id": "i-0d2152d74892424b9",
+          "state": "running",
+          "type": "c5.large",
+          "ownership": "owned",
+          "tags": {
+            "Owner": "24110337",
+            "Project": "EC2-Benchmarking",
+            "Name": "benchmark-c5"
+          },
+          "volumes": [
+            {
+              "id": "vol-0d89b4a1fc130fab9",
+              "delete_on_termination": true
+            }
+          ],
+          "security_groups": [
+            "sg-0e8e38b03fc418749"
+          ]
+        },
+        {
+          "id": "i-0c8e45e0a399bd9d7",
+          "state": "running",
+          "type": "t3.medium",
+          "ownership": "owned",
+          "tags": {
+            "Project": "EC2-Benchmarking",
+            "Owner": "24110337",
+            "Name": "benchmark-t3-standard"
+          },
+          "volumes": [
+            {
+              "id": "vol-051d48260f81f0b6d",
+              "delete_on_termination": true
+            }
+          ],
+          "security_groups": [
+            "sg-0e8e38b03fc418749"
+          ]
+        },
+        {
+          "id": "i-00a914733efd4537f",
+          "state": "running",
+          "type": "t3.medium",
+          "ownership": "owned",
+          "tags": {
+            "Project": "EC2-Benchmarking",
+            "Name": "benchmark-t3-unlimited",
+            "Owner": "24110337"
+          },
+          "volumes": [
+            {
+              "id": "vol-02d43e2dbc9e976ae",
+              "delete_on_termination": true
+            }
+          ],
+          "security_groups": [
+            "sg-0e8e38b03fc418749"
+          ]
+        }
+      ]
+    },
+    "volumes": {
+      "ok": true,
+      "items": [
+        {
+          "id": "vol-0d89b4a1fc130fab9",
+          "state": "in-use",
+          "size_gib": 12,
+          "ownership": "owned",
+          "tags": {
+            "Project": "EC2-Benchmarking",
+            "Owner": "24110337"
+          },
+          "attached_to": [
+            "i-0d2152d74892424b9"
+          ]
+        },
+        {
+          "id": "vol-0d94fc98d1dfa0fba",
+          "state": "in-use",
+          "size_gib": 12,
+          "ownership": "owned",
+          "tags": {
+            "Owner": "24110337",
+            "Project": "EC2-Benchmarking"
+          },
+          "attached_to": [
+            "i-00ec27e9ec66ca32b"
+          ]
+        },
+        {
+          "id": "vol-051d48260f81f0b6d",
+          "state": "in-use",
+          "size_gib": 12,
+          "ownership": "owned",
+          "tags": {
+            "Owner": "24110337",
+            "Project": "EC2-Benchmarking"
+          },
+          "attached_to": [
+            "i-0c8e45e0a399bd9d7"
+          ]
+        },
+        {
+          "id": "vol-02d43e2dbc9e976ae",
+          "state": "in-use",
+          "size_gib": 12,
+          "ownership": "owned",
+          "tags": {
+            "Owner": "24110337",
+            "Project": "EC2-Benchmarking"
+          },
+          "attached_to": [
+            "i-00a914733efd4537f"
+          ]
+        }
+      ]
+    },
+    "security_groups": {
+      "ok": true,
+      "items": [
+        {
+          "id": "sg-0e8e38b03fc418749",
+          "name": "ec2-benchmark-sg",
+          "ownership": "owned",
+          "tags": {
+            "Owner": "24110337",
+            "Project": "EC2-Benchmarking"
+          },
+          "inbound_rule_count": 0
+        }
+      ]
+    },
+    "addresses": {
+      "ok": true,
+      "items": []
+    },
+    "snapshots": {
+      "ok": true,
+      "items": []
+    }
+  },
+  "manual_review": {
+    "s3": {
+      "ok": true,
+      "names": [],
+      "ownership": "manual-review"
+    },
+    "cloudwatch_dashboards": {
+      "ok": true,
+      "names": [],
+      "ownership": "manual-review"
+    }
+  },
+  "extra_tagged": [],
+  "status": "INVENTORY_OK_REVIEW_BEFORE_ACTION",
+  "manual_list_denied": false
+}

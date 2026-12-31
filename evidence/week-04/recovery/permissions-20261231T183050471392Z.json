@@ -1,0 +1,12 @@
+{
+  "time_utc": "2026-12-31T18:30:43Z",
+  "scope": "permission checks using original SG (no mutations)",
+  "results": {
+    "create-security-group": "PERMISSION_DRYRUN_OK",
+    "t3-standard": "PERMISSION_DRYRUN_OK",
+    "t3-unlimited": "PERMISSION_DRYRUN_OK",
+    "m5-large": "PERMISSION_DRYRUN_OK",
+    "c5-large": "PERMISSION_DRYRUN_OK"
+  },
+  "status": "PERMISSIONS_DRYRUN_OK"
+}
